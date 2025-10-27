@@ -1,0 +1,18 @@
+# Node modules
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Build folders
+dist/
+build/
+
+# Any installers or zip files
+*.zip
+*.msi
+*.exe
